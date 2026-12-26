@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 
 
-MESSAGE = "Quick, refill me before that second pen turns an honest mistake into a career."
+MESSAGE = "Hurry with my 3pm refill—the pen in here just tapped my handle and told a pencil, 'The balcony's extra.'"
 
 
 if __name__ == "__main__":
